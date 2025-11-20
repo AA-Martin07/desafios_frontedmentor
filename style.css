@@ -1,0 +1,75 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Gill Sans', Calibri, sans-serif;
+}
+
+body {
+  background: #f4f6f8;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.content {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 24px;
+  padding: 20px 0;
+}
+
+.blue-box {
+  background: #d6e2f0ff;
+  width: min(1100px, 92vw);
+  height: 500px;
+  padding: 60px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 20px 40px rgba(17, 40, 79, 0.08), 0 12px 24px rgba(17,40,79,0.06);
+}
+
+.card {
+  background: #ffffff;
+  width: 260px;
+  border-radius: 12px;
+  padding: 15px 15px 24px;
+  text-align: center;
+  box-shadow: 0 10px 20px rgba(2,6,23,0.08);
+  overflow: hidden;
+}
+
+.card img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 10px;
+}
+
+.card h1 {
+  font-size: 16px;
+  margin-top: 18px;
+  color: #12223a;
+  line-height: 1.2;
+  font-weight: 700;
+}
+
+.card .lead {
+  font-size: 13px;
+  color: #77839a;
+  margin-top: 10px;
+  line-height: 1.4;
+}
+
+.attribution {
+  text-align: center;
+  padding: 10px 0;
+  font-size: 13px;
+  color: #6b7280;
+}
